@@ -1,0 +1,10 @@
+{
+  "name": "alice-gemini-webhook",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Webhook для навыка Яндекс Алисы на Vercel с Gemini API и поиском через Serper (без Redis)",
+  "engines": {
+    "node": ">=18"
+  }
+}
